@@ -26,6 +26,16 @@ Configure __hosts__ file if you have to __/etc/hosts__ and add your subdomain:
 - [ ] one application may create several different instances on different ports depending on implementation, sharing static properties with all other servers and applications pointing to the same folder  
 - [x] Execute __node application.js__ and start your app.  
 
+- ### Swap of `ports` in `applications`  
+- [ ] starting new application based on server from the same folder will throw an error  
+- [ ] in each of your applications sharing server folder `close` and `listen` the http server using your own port, you might choose to load it from a separate `.json`  
+- [x]  
+```
+var myport = 5000;
+var protossche = require('./index.js');
+protossche.serverche.htserv.close().listen(myport);
+```
+
 ## Apache Configuration  
 
 Load or enable in your httpd file the proxy modules:  
