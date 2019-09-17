@@ -29,7 +29,7 @@ Configure __hosts__ file if you have to __/etc/hosts__ and add your subdomain:
 - ### Swap of `ports` in `applications`  
 - [ ] starting new application based on server from the same folder will throw an error  
 - [ ] in each of your applications sharing server folder `close` and `listen` the http server using your own port, you might choose to load it from a separate `.json`  
-- [x]  
+- [x] __code example:__  
 ```
 var myport = 5000;
 var protossche = require('./index.js');
