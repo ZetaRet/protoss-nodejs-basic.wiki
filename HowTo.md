@@ -5,8 +5,26 @@ Configure __hosts__ file if you have to __/etc/hosts__ and add your subdomain:
 127.0.0.1 my.nodewebsite.com.localhost
 ```
 
-## Open terminal in the node.js server folder  
-Execute __node index.js__ and start the server.  
+## Open terminal in the ProtoSS node.js server folder  
+- ### Configure basic ProtoSS server  
+- [x] Execute __node index.js__ and start the server.  
+
+- ### Configure module `Subserver`  
+- [ ] create or copy `stats.json` in `index.js` folder  
+- [ ] check `modules\Subserver_stats.json`  
+- [x] Execute __node index.js__ and start the subserver.  
+
+- ### Configure `example.js`  
+- [ ] check `Subserver` configuration  
+- [x] Execute __node example.js__ and start the example.  
+
+- ### Configure your own `application.js`  
+- [ ] check `example.js` configuration  
+- [ ] configure `stats.json` with the right server module, you might use your own implementation  
+- [ ] server starts automatically, you might choose to stop it and execute different logic  
+- [ ] several applications requiring the same `index.js` will load and share the same `stats.json` and therefor base server module  
+- [ ] one application may create several different instances on different ports depending on implementation, sharing static properties with all other servers and applications pointing to the same folder  
+- [x] Execute __node application.js__ and start your app.  
 
 ## Apache Configuration  
 
