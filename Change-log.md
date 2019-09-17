@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.1.3__  
+
+- index FS interval functions  
+- Subserver route augmentation  
+- example.js added loading index.js as module and configuring simple site  
+
 __v1.1.2__  
 
 - index.js module.exports  
@@ -11,3 +17,8 @@ __v1.1.1__
 - server modules and sample stats.json  
 - module documentation  
 - Subserver route methods  
+
+__v1.1.0__  
+
+- route object  
+- source optimization  
