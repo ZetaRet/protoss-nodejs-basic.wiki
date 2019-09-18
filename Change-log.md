@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.2.0__  
+
+- new Voyage server added in modules  
+- swaps of servers, ports and modules is eloquent  
+- pointers to MD documentation  
+
 __v1.1.4__  
 
 - updated example.js  
