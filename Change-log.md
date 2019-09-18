@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.1.4__  
+
+- updated example.js  
+- Subserver route optimization and root emit  
+
 __v1.1.3__  
 
 - index FS interval functions  
