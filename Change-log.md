@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.2.1__  
+
+- new LobbyServer module added with internal classes  
+- Voyage and LobbyServer stats.json added in modules  
+
 __v1.2.0__  
 
 - new Voyage server added in modules  
