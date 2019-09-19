@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.2.2__  
+
+- LobbyServer secure channel connectTo parameter, default events and debug on connect  
+
 __v1.2.1__  
 
 - new LobbyServer module added with internal classes  
