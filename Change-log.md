@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.2.3__  
+
+- HTTPS support in base ProtoSSChe server  
+- external configuration in stats.json of https server  
+- request and https request polyfill of htserv  
+
 __v1.2.2__  
 
 - LobbyServer secure channel connectTo parameter, default events and debug on connect  
