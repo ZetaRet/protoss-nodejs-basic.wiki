@@ -5,7 +5,7 @@ Configure __hosts__ file if you have to __/etc/hosts__ and add your subdomain:
 127.0.0.1 my.nodewebsite.com.localhost
 ```
 
-## Open terminal in the ProtoSS node.js server folder  
+## Open terminal in the ProtoSS node server folder  
 - ### Configure basic ProtoSS server  
 - [x] Execute __node index.js__ and start the server.  
 
@@ -58,9 +58,9 @@ Add to your `vhost` configuration of __ServerName my.nodewebsite.com.localhost__
 ProxyPass /node http://my.nodewebsite.com.localhost:8888/node  
 ```
 
-__/node__ is your base url, you might omit it in the node url  
-__http://my.nodewebsite.com.localhost__ is your node host, use raw __http__ for performance instead of __https__, `ssl` can be enforced from the next server layer of `Apache/NGINX`  
-__8888__ is your node.js listen port  
+`/node` is your base url, you might omit it in the node url  
+`http://my.nodewebsite.com.localhost` is your node host, use raw __http__ for performance instead of __https__, `ssl` can be enforced from the next server layer of `Apache/NGINX`  
+`8888` is your node listen port  
 
 Create folder __node__ in the root of your domain and create __.htaccess__ with the following code:  
 
