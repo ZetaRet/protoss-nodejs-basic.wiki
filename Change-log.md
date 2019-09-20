@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.3.0__  
+
+- new CardServer module added with internal classes  
+- documentation extended of LobbyServer  
+
 __v1.2.3__  
 
 - HTTPS support in base ProtoSSChe server  
