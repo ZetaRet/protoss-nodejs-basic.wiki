@@ -51,6 +51,20 @@ Load or enable in your `httpd` file the __proxy modules__:
 LoadModule proxy_module modules/mod_proxy.so  
 LoadModule proxy_http_module modules/mod_proxy_http.so  
 ```
+Enable `HTTP/2`, if you need it locally, node will leverage the protocol:  
+```
+LoadModule proxy_http2_module modules/mod_proxy_http2.so  
+
+LoadModule http2_module modules/mod_http2.so  
+
+ProtocolsHonorOrder On  
+Protocols h2 http/1.1  
+```
+
+Enable `SSL`, if you need it locally, and configure the server keys:  
+```
+LoadModule ssl_module modules/mod_ssl.so
+```
 
 Add to your `vhost` configuration of __ServerName my.nodewebsite.com.localhost__ the proxy line:  
 
@@ -62,7 +76,13 @@ ProxyPass /node http://my.nodewebsite.com.localhost:8888/node
 `http://my.nodewebsite.com.localhost` is your node host, use raw __http__ for performance instead of __https__, `ssl` can be enforced from the next server layer of `Apache/NGINX`  
 `8888` is your node listen port  
 
-Create folder __node__ in the root of your domain and create __.htaccess__ with the following code:  
+`GZIP` transfer is enabled per header `content-type` and requires `deflate module`.  
+
+```
+LoadModule deflate_module modules/mod_deflate.so
+```  
+
+Create folder __node__ in the root of your domain and create `.htaccess` with the following code:  
 
 ```
 RewriteEngine On
@@ -72,24 +92,20 @@ AddOutputFilterByType DEFLATE text/plain
 AddOutputFilterByType DEFLATE text/html
 AddOutputFilterByType DEFLATE text/xml
 AddOutputFilterByType DEFLATE text/css
+AddOutputFilterByType DEFLATE text/javascript
 AddOutputFilterByType DEFLATE application/xml
 AddOutputFilterByType DEFLATE application/xhtml+xml
 AddOutputFilterByType DEFLATE application/rss+xml
 AddOutputFilterByType DEFLATE application/javascript
 AddOutputFilterByType DEFLATE application/x-javascript
+AddOutputFilterByType DEFLATE application/json
 ```
 
-__AddOutputFilterByType DEFLATE__ can exist in several places including root `.htaccess`  
+`AddOutputFilterByType DEFLATE` can exist in several places including root `.htaccess`  
 or main `httpd` file, if you have access to it  
 
 ```
-AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript
-```
-
-Requires `deflate module` enabled.  
-
-```
-LoadModule deflate_module modules/mod_deflate.so
+AddOutputFilterByType DEFLATE text/plain text/html text/xml text/css text/javascript application/xml application/xhtml+xml application/rss+xml application/javascript application/x-javascript application/json
 ```
 
 Sample `vhost` for __localhost__:  
