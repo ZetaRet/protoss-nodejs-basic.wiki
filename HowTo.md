@@ -29,6 +29,7 @@ Configure __hosts__ file if you have to __/etc/hosts__ and add your subdomain:
 - ### Swap of `ports` in `applications`  
 - [ ] starting new application based on server from the same folder will throw an error  
 - [ ] in each of your applications sharing server folder `close` and `listen` the http server using your own port, you might choose to load it from a separate `.json`  
+- [ ] use `htport: 0` in your `stats.json` to listen on __random__ port, or negative integer `htport: -1` to disable auto listen in `index.js`  
 - [x] __code example:__  
 ```
 var myport = 5000;
@@ -36,23 +37,29 @@ var protossche = require('./index.js');
 protossche.serverche.htserv.close().listen(myport);
 ```
 
+## Configure HTTPS server  
+- set `https: true` in `stats.json`  
+- place `key.pem` and `cert.pem` in your server folder of `index.js`  
+- or specify `httpsop` Object in `stats.json` for any additional Node server configuration based on official documentation  
+- special __https__ options keys: `keyPath`, `certPath`, `pfxPath`, `caPath`  
+
 ## Apache Configuration  
 
-Load or enable in your httpd file the proxy modules:  
+Load or enable in your `httpd` file the __proxy modules__:  
 
 ```
 LoadModule proxy_module modules/mod_proxy.so  
 LoadModule proxy_http_module modules/mod_proxy_http.so  
 ```
 
-Add to your vhost configuration of __ServerName my.nodewebsite.com.localhost__ the proxy line:  
+Add to your `vhost` configuration of __ServerName my.nodewebsite.com.localhost__ the proxy line:  
 
 ```
 ProxyPass /node http://my.nodewebsite.com.localhost:8888/node  
 ```
 
-__/node__ is your base url, you might omit it in the node.js url  
-__http://my.nodewebsite.com.localhost__ is your node.js host  
+__/node__ is your base url, you might omit it in the node url  
+__http://my.nodewebsite.com.localhost__ is your node host, use raw __http__ for performance instead of __https__, `ssl` can be enforced from the next server layer of `Apache/NGINX`  
 __8888__ is your node.js listen port  
 
 Create folder __node__ in the root of your domain and create __.htaccess__ with the following code:  
@@ -72,20 +79,20 @@ AddOutputFilterByType DEFLATE application/javascript
 AddOutputFilterByType DEFLATE application/x-javascript
 ```
 
-__AddOutputFilterByType DEFLATE__ can be placed in several places including root .htaccess  
-including your main httpd file, if you have access to it
+__AddOutputFilterByType DEFLATE__ can exist in several places including root `.htaccess`  
+or main `httpd` file, if you have access to it  
 
 ```
 AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript
 ```
 
-Requires deflate module enabled.
+Requires `deflate module` enabled.  
 
 ```
 LoadModule deflate_module modules/mod_deflate.so
 ```
 
-Sample vhost for localhost:  
+Sample `vhost` for __localhost__:  
 ```
 <VirtualHost *:80>
 	ServerName my.nodewebsite.com.localhost
@@ -100,6 +107,6 @@ Sample vhost for localhost:
 </VirtualHost>
 ```
 
-The Apache configuration can be modified to work with NGINX server.  
-Caching of assets depends on all the other configurations.  
-Node.js works with PHP simultaneously. Logic is separated by folder.  
+The `Apache` configuration can be modified to work with `NGINX` server.  
+`Caching` of assets depends on all the other configurations.  
+`Node.js` works with `PHP` simultaneously. Logic is separated by `folder`.  
