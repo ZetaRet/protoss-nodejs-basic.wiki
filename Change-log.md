@@ -1,5 +1,13 @@
 ## Change log  
 
+__v1.3.1__  
+
+- protected properties and methods in documentation of index.js  
+- transfer of https configuration from statsout to statsin of env object  
+- transfer of loaded module and extended server class to index module  
+- updateCookies method added in base server class  
+- example.js comments  
+
 __v1.3.0__  
 
 - new CardServer module added with internal classes  
