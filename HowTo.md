@@ -61,10 +61,33 @@ ProtocolsHonorOrder On
 Protocols h2 http/1.1  
 ```
 
+##  
+
 Enable `SSL`, if you need it locally, and configure the server keys:  
 ```
 LoadModule ssl_module modules/mod_ssl.so
 ```
+Generate self-signed certificates [online](https://www.selfsignedcertificate.com/) or offline.  
+Configure listen ports in `httpd`:
+```
+Listen 0.0.0.0:80
+Listen [::0]:80
+
+Listen 0.0.0.0:443
+Listen [::0]:443
+```
+Enable `SSL` engine in your `vhost` configuration and add the secure port:  
+```
+<VirtualHost *:80 *:443>
+	...
+	SSLEngine on
+	SSLCertificateKeyFile "Drive:\path\to\certs\my.nodewebsite.com.localhost.key"
+	SSLCertificateFile "Drive:\path\to\certs\my.nodewebsite.com.localhost.cert"
+	...
+</VirtualHost>
+```
+
+##  
 
 Add to your `vhost` configuration of __ServerName my.nodewebsite.com.localhost__ the proxy line:  
 
@@ -75,6 +98,8 @@ ProxyPass /node http://my.nodewebsite.com.localhost:8888/node
 `/node` is your base url, you might omit it in the node url  
 `http://my.nodewebsite.com.localhost` is your node host, use raw __http__ for performance instead of __https__, `ssl` can be enforced from the next server layer of `Apache/NGINX`  
 `8888` is your node listen port  
+
+##  
 
 `GZIP` transfer is enabled per header `content-type` and requires `deflate module`.  
 
@@ -108,6 +133,8 @@ or main `httpd` file, if you have access to it
 AddOutputFilterByType DEFLATE text/plain text/html text/xml text/css text/javascript application/xml application/xhtml+xml application/rss+xml application/javascript application/x-javascript application/json
 ```
 
+##  
+
 Sample `vhost` for __localhost__:  
 ```
 <VirtualHost *:80>
@@ -123,6 +150,31 @@ Sample `vhost` for __localhost__:
 </VirtualHost>
 ```
 
+##  
+
+`Caching` of assets depends on all the other configurations and requires `expires_module`:  
+```
+LoadModule expires_module modules/mod_expires.so
+```
+Add to `.htaccess`:  
+```
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType video/mp4 "access 1 month"
+ExpiresByType video/webm "access 1 month"
+ExpiresByType image/gif "access 1 month"
+ExpiresByType image/png "access 1 month"
+ExpiresByType image/jpg "access 1 month"
+ExpiresByType image/x-icon "access 1 month"
+ExpiresByType font/woff "access 1 month"
+</IfModule>
+```
+Caching of `JS/CSS` files on user machines is not promoted due to security reasons and requires additional version mechanism.  
+
+##  
+
 The `Apache` configuration can be modified to work with `NGINX` server.  
-`Caching` of assets depends on all the other configurations.  
+
 `Node.js` works with `PHP` simultaneously. Logic is separated by `folder`.  
+
+`Now all of your nodes are fully automated with GZIP, SSL, CACHE, H2`
