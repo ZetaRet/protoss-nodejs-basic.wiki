@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.3.2__  
+
+- XProtoSSChe server augments body to request  
+
 __v1.3.1__  
 
 - protected properties and methods in documentation of index.js  
