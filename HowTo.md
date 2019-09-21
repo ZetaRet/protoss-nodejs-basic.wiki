@@ -178,3 +178,15 @@ The `Apache` configuration can be modified to work with `NGINX` server.
 `Node.js` works with `PHP` simultaneously. Logic is separated by `folder`.  
 
 `Now all of your nodes are fully automated with GZIP, SSL, CACHE, H2`
+
+##  
+
+We call this wearable node architecture the [`Primal Ancient Unhallowed Essence Server Set`](https://www.youtube.com/watch?v=aw0bZdNhuOM)  
+- Apache Helmet `Accursed Visage`  
+- SSL Armor `Cage of the Hellborn`  
+- Cache Gloves `Fiendish Grips`  
+- H2 Pauldrons `Unsanctified Shoulders`  
+- PHP Pants `Unholy Plates`  
+- GZIP Boots `Hell Walkers`  
+
+`Accept this configurable torment level and multishot. Hell is a state of mind.`
