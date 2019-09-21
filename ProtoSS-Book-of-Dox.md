@@ -1,0 +1,11 @@
+## ProtoSS Book of Dox  
+
+# [Index of ProtoSSChe server](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/index.md)  
+__Included Modules:__  
+- [XProtoSSChe - Basic extender and nullifier](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/XProtoSSChe.md)  
+  - [Subserver - Route map listener](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/Subserver.md)  
+    - [Voyage - Routes dynamically to a new destination](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/Voyage.md)  
+    - [LobbyServer - Lobby auth, rooms, and applications](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/LobbyServer.md)  
+      - [CardServer - Connected to lobby with card games and micro apps](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/CardServer.md)  
+
+`Links to Markdown generated documents based JSON descriptors`  
