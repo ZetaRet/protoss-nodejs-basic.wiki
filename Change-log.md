@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.3.5__  
+
+- readRequestBody in index checks for aborted request and proceeds with empty body  
+- autoCookie in XProtoSSChe  
+
 __v1.3.4__  
 
 - async option before endResponse of XProtoSSChe and event on response  
