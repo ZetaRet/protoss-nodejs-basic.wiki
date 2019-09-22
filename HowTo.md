@@ -101,6 +101,36 @@ ProxyPass /node http://my.nodewebsite.com.localhost:8888/node
 
 ##  
 
+`Rewrite` of url is usually required by `rewrite_module`:  
+
+```
+LoadModule rewrite_module modules/mod_rewrite.so
+```
+
+Add to root of the domain `.htaccess` for both dynamic `route` binding and `SSL`:
+
+```
+RewriteEngine On
+RewriteBase /
+
+RewriteCond %{HTTPS} !=on
+RewriteRule ^/?(.*) https://%{SERVER_NAME}/$1 [R,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /?htPath=1 [L]
+```
+
+And in each folder of interest, before the other `.htaccess` code:  
+```
+RewriteEngine On
+RewriteBase /
+```
+
+If your system runs with `Indexes` enabled, you should either disable them for production or put new `.htaccess` in each folder with the code above. This will require and empty `index.php` or `index.html` in the same folder, returning its content including an empty file.  
+
+##  
+
 `GZIP` transfer is enabled per header `content-type` and requires `deflate module`.  
 
 ```
@@ -110,9 +140,6 @@ LoadModule deflate_module modules/mod_deflate.so
 Create folder __node__ in the root of your domain and create `.htaccess` with the following code:  
 
 ```
-RewriteEngine On
-RewriteBase /
-
 AddOutputFilterByType DEFLATE text/plain
 AddOutputFilterByType DEFLATE text/html
 AddOutputFilterByType DEFLATE text/xml
