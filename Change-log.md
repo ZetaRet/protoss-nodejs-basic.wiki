@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.3.4__  
+
+- async option before endResponse of XProtoSSChe and event on response  
+- updateCookies call in XProtoSSChe.endResponse  
+- updated example.js with throttled async response  
+
 __v1.3.3__  
 
 - getModuleInstance function added  
