@@ -127,7 +127,7 @@ RewriteEngine On
 RewriteBase /
 ```
 
-If your system runs with `Indexes` enabled, you should either disable them for production or put new `.htaccess` in each folder with the code above. This will require and empty `index.php` or `index.html` in the same folder, returning its content including an empty file.  
+If your system runs with `Indexes` enabled, you should either disable them for production or put new `.htaccess` in each folder with the code above. This will require `index.php` or `index.html` in the same folder, returning its content including an empty file.  
 
 ##  
 
