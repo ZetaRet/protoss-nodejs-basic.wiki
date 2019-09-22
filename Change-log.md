@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.3.3__  
+
+- getModuleInstance function added  
+- H2 server enabled per httpsop configuration in stats.json, only secured servers are allowed  
+
 __v1.3.2__  
 
 - XProtoSSChe server augments body to request  
