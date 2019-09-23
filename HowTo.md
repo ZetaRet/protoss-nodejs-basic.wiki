@@ -131,10 +131,12 @@ If your system runs with `Indexes` enabled, you should either disable them for p
 
 ##  
 
-`GZIP` transfer is enabled per header `content-type` and requires `deflate module`.  
+`GZIP` transfer is enabled per header `content-type` and requires `deflate module` + `filter module`.  
 
 ```
 LoadModule deflate_module modules/mod_deflate.so
+
+LoadModule filter_module modules/mod_filter.so
 ```  
 
 Create folder __node__ in the root of your domain and create `.htaccess` with the following code:  
