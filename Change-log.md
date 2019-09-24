@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.3.6__  
+
+- global.ProtoSSCheStatsFile check before default stats.json file path  
+
 __v1.3.5__  
 
 - readRequestBody in index checks for aborted request and proceeds with empty body  
