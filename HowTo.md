@@ -1,5 +1,5 @@
 ## Localhost development  
-Configure __hosts__ file if you have to __/etc/hosts__ and add your subdomain:  
+Configure __hosts__ file if you have access to __/etc/hosts__ and add your subdomain:  
 ```
 127.0.0.1 localhost
 127.0.0.1 my.nodewebsite.com.localhost
