@@ -21,6 +21,7 @@ Configure __hosts__ file if you have access to __/etc/hosts__ and add your subdo
 - ### Configure your own `application.js`  
 - [ ] check `example.js` configuration  
 - [ ] configure `stats.json` with the right server module, you might use your own implementation  
+- [ ] you can change path to `stats.json` from `global.ProtoSSCheStatsFile` before loading `index.js`  
 - [ ] server starts automatically, you might choose to stop it and execute different logic  
 - [ ] several applications requiring the same `index.js` will load and share the same `stats.json` and therefor base server module  
 - [ ] one application may create several different instances on different ports depending on implementation, sharing static properties with all other servers and applications pointing to the same folder  
@@ -48,17 +49,17 @@ protossche.serverche.htserv.close().listen(myport);
 Load or enable in your `httpd` file the __proxy modules__:  
 
 ```
-LoadModule proxy_module modules/mod_proxy.so  
-LoadModule proxy_http_module modules/mod_proxy_http.so  
+LoadModule proxy_module modules/mod_proxy.so
+LoadModule proxy_http_module modules/mod_proxy_http.so
 ```
 Enable `HTTP/2`, if you need it locally, node will leverage the protocol:  
 ```
-LoadModule proxy_http2_module modules/mod_proxy_http2.so  
+LoadModule proxy_http2_module modules/mod_proxy_http2.so
 
-LoadModule http2_module modules/mod_http2.so  
+LoadModule http2_module modules/mod_http2.so
 
-ProtocolsHonorOrder On  
-Protocols h2 http/1.1  
+ProtocolsHonorOrder On
+Protocols h2 http/1.1
 ```
 
 ##  
@@ -68,7 +69,7 @@ Enable `SSL`, if you need it locally, and configure the server keys:
 LoadModule ssl_module modules/mod_ssl.so
 ```
 Generate self-signed certificates [online](https://www.selfsignedcertificate.com/) or offline.  
-Configure listen ports in `httpd`:
+Configure listen ports in `httpd`:  
 ```
 Listen 0.0.0.0:80
 Listen [::0]:80
@@ -92,12 +93,14 @@ Enable `SSL` engine in your `vhost` configuration and add the secure port:
 Add to your `vhost` configuration of __ServerName my.nodewebsite.com.localhost__ the proxy line:  
 
 ```
-ProxyPass /node http://my.nodewebsite.com.localhost:8888/node  
+ProxyPass /node http://my.nodewebsite.com.localhost:8888/node
 ```
 
-`/node` is your base url, you might omit it in the node url  
+`/node` is your base url, you might omit it in the node url or change it  
 `http://my.nodewebsite.com.localhost` is your node host, use raw __http__ for performance instead of __https__, `ssl` can be enforced from the next server layer of `Apache/NGINX`  
 `8888` is your node listen port  
+
+You can load many `ProxyPass` lines with different base url, port or node host, including referring to the same host and port node from another route.  
 
 ##  
 
@@ -107,7 +110,7 @@ ProxyPass /node http://my.nodewebsite.com.localhost:8888/node
 LoadModule rewrite_module modules/mod_rewrite.so
 ```
 
-Add to root of the domain `.htaccess` for both dynamic `route` binding and `SSL`:
+Add to root of the domain `.htaccess` for both dynamic `route` binding and `SSL`:  
 
 ```
 RewriteEngine On
@@ -207,7 +210,7 @@ The `Apache` configuration can be modified to work with `NGINX` server.
 
 `Node.js` works with `PHP` simultaneously. Logic is separated by `folder`.  
 
-`Now all of your nodes are fully automated with GZIP, SSL, CACHE, H2`
+`Now all of your nodes are fully automated with GZIP, SSL, CACHE, H2`  
 
 ##  
 
@@ -219,4 +222,4 @@ We call this wearable node architecture the [`Primal Ancient Unhallowed Essence 
 - PHP Pants `Unholy Plates`  
 - GZIP Boots `Hell Walkers`  
 
-`Accept this configurable torment level and multishot. Hell is a state of mind.`
+`Accept this configurable torment level and multishot. Hell is a state of mind.`  
