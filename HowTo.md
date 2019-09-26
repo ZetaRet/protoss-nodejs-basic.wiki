@@ -188,7 +188,7 @@ Sample `vhost` for __localhost__:
 </VirtualHost>
 ```
 
-`Indexes`, `Includes`, `FollowSymLinks`, `MultiViews` might require separate module load, and can be disabled on production. Misconfiguration can create server confusion, use them for security and quick API access, depending on service type.  
+`Indexes`, `Includes`, `FollowSymLinks`, `MultiViews` might require separate module load, and can be disabled on production. Misconfiguration can create server confusion and require more awareness, use them for security and quick API access, depending on service type.  
 ```
 LoadModule negotiation_module modules/mod_negotiation.so
 LoadModule include_module modules/mod_include.so
@@ -233,5 +233,7 @@ We call this wearable node architecture the [`Primal Ancient Unhallowed Essence 
 - H2 Pauldrons `Unsanctified Shoulders`  
 - PHP Pants `Unholy Plates`  
 - GZIP Boots `Hell Walkers`  
+
+The `set` appears monstrous but can `transmogrify`, granting more reliable zombie reduction and maintaining an additional DDoS guarding layer on top of it for toughness. If you are lucky to get the NGINX Helmet with a diamond in it, then you can get the cooldown reduction stat. Or swap the pants with the Java Leggings. While keeping the general set bonus, some magical attributes can create a difference.  
 
 `Accept this configurable torment level and multishot. Hell is a state of mind.`  
