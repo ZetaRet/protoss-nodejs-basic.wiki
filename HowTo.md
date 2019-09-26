@@ -55,9 +55,10 @@ LoadModule proxy_http_module modules/mod_proxy_http.so
 Enable `HTTP/2`, if you need it locally, node will leverage the protocol:  
 ```
 LoadModule proxy_http2_module modules/mod_proxy_http2.so
-
 LoadModule http2_module modules/mod_http2.so
-
+```
+Enforce protocols in main `httpd` and/or `vhost`:  
+```
 ProtocolsHonorOrder On
 Protocols h2 http/1.1
 ```
@@ -167,6 +168,11 @@ AddOutputFilterByType DEFLATE text/plain text/html text/xml text/css text/javasc
 
 ##  
 
+Use `vhost` module:  
+```
+LoadModule vhost_alias_module modules/mod_vhost_alias.so
+```
+
 Sample `vhost` for __localhost__:  
 ```
 <VirtualHost *:80>
@@ -180,6 +186,12 @@ Sample `vhost` for __localhost__:
 		Require local
 	</Directory>
 </VirtualHost>
+```
+
+`Indexes`, `Includes`, `FollowSymLinks`, `MultiViews` might require separate module load, and can be disabled on production. Misconfiguration can create server confusion, use them for security and quick API access, depending on service type.  
+```
+LoadModule negotiation_module modules/mod_negotiation.so
+LoadModule include_module modules/mod_include.so
 ```
 
 ##  
@@ -208,7 +220,7 @@ Caching of `JS/CSS` files on user machines is not promoted due to security reaso
 
 The `Apache` configuration can be modified to work with `NGINX` server.  
 
-`Node.js` works with `PHP` simultaneously. Logic is separated by `folder`.  
+`Node.js` works with `PHP` simultaneously, or any other server using `ProxyPass`. Logic is separated by `folder`.  
 
 `Now all of your nodes are fully automated with GZIP, SSL, CACHE, H2`  
 
