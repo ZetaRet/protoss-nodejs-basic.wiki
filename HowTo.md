@@ -179,6 +179,7 @@ Sample `vhost` for __localhost__:
 	ServerName my.nodewebsite.com.localhost
 	ServerAlias my.nodewebsite.com.localhost
 	DocumentRoot "Drive:\path\to\website"
+	ProxyPass /node/images !
 	ProxyPass /node http://my.nodewebsite.com.localhost:8888/node
 	<Directory "Drive:\path\to\website">
 		Options +Indexes +Includes +FollowSymLinks +MultiViews
