@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.4.0__  
+
+- server layer responses in XProtoSSChe instances  
+
 __v1.3.6__  
 
 - global.ProtoSSCheStatsFile check before default stats.json file path  
