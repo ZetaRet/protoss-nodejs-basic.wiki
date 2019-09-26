@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.4.1__  
+
+- index prepends global.ProtoSSCheXServerPath to external server module path instance  
+
 __v1.4.0__  
 
 - server layer responses in XProtoSSChe instances  
