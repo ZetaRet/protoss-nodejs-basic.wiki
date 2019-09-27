@@ -1,93 +1,97 @@
 ## Change log  
 
+__v1.4.2__  
+
+- module servers initiate with *global.SERVERRequireModule*  
+
 __v1.4.1__  
 
-- index prepends global.ProtoSSCheXServerPath to external server module path instance  
+- index prepends *global.ProtoSSCheXServerPath* to external server module path instance  
 
 __v1.4.0__  
 
-- server layer responses in XProtoSSChe instances  
+- server layer responses in `XProtoSSChe` instances  
 
 __v1.3.6__  
 
-- global.ProtoSSCheStatsFile check before default stats.json file path  
+- *global.ProtoSSCheStatsFile* check before default `stats.json` file path  
 
 __v1.3.5__  
 
-- readRequestBody in index checks for aborted request and proceeds with empty body  
-- autoCookie in XProtoSSChe  
+- `readRequestBody` in index checks for aborted request and proceeds with empty body  
+- `autoCookie` in *XProtoSSChe*  
 
 __v1.3.4__  
 
-- async option before endResponse of XProtoSSChe and event on response  
-- updateCookies call in XProtoSSChe.endResponse  
-- updated example.js with throttled async response  
+- `async` option before `endResponse` of *XProtoSSChe* and event on response  
+- `updateCookies` call in *XProtoSSChe.endResponse*  
+- updated `example.js` with throttled async response  
 
 __v1.3.3__  
 
-- getModuleInstance function added  
-- H2 server enabled per httpsop configuration in stats.json, only secured servers are allowed  
+- `getModuleInstance` function added  
+- `H2` server enabled per `httpsop` configuration in `stats.json`, only secured servers are allowed  
 
 __v1.3.2__  
 
-- XProtoSSChe server augments body to request  
+- *XProtoSSChe* server augments body to *request*  
 
 __v1.3.1__  
 
-- protected properties and methods in documentation of index.js  
-- transfer of https configuration from statsout to statsin of env object  
-- transfer of loaded module and extended server class to index module  
-- updateCookies method added in base server class  
-- example.js comments  
+- protected properties and methods in documentation of `index.js`  
+- transfer of `https configuration` from `statsout` to `statsin` of `env` object  
+- transfer of loaded module and extended server class to `index` module  
+- `updateCookies` method added in base server class  
+- `example.js` comments  
 
 __v1.3.0__  
 
-- new CardServer module added with internal classes  
-- documentation extended of LobbyServer  
+- new `CardServer` module added with internal classes  
+- documentation extended of `LobbyServer`  
 
 __v1.2.3__  
 
-- HTTPS support in base ProtoSSChe server  
-- external configuration in stats.json of https server  
-- request and https request polyfill of htserv  
+- `HTTPS` support in base *ProtoSSChe* server  
+- external configuration in `stats.json` of https server  
+- `request` and `https request` polyfill of `htserv`  
 
 __v1.2.2__  
 
-- LobbyServer secure channel connectTo parameter, default events and debug on connect  
+- *LobbyServer* secure channel `connectTo` parameter, default events and debug on connect  
 
 __v1.2.1__  
 
-- new LobbyServer module added with internal classes  
-- Voyage and LobbyServer stats.json added in modules  
+- new `LobbyServer` module added with internal classes  
+- `Voyage` and `LobbyServer` `stats.json` added in modules  
 
 __v1.2.0__  
 
-- new Voyage server added in modules  
+- new `Voyage` server added in modules  
 - swaps of servers, ports and modules is eloquent  
 - pointers to MD documentation  
 
 __v1.1.4__  
 
-- updated example.js  
-- Subserver route optimization and root emit  
+- updated `example.js`  
+- `Subserver` route optimization and root emit  
 
 __v1.1.3__  
 
-- index FS interval functions  
-- Subserver route augmentation  
-- example.js added loading index.js as module and configuring simple site  
+- index `FS` interval functions  
+- `Subserver` route augmentation  
+- `example.js` added loading `index.js` as module and configuring simple site  
 
 __v1.1.2__  
 
-- index.js module.exports  
+- `index.js` `module.exports`  
 - environment object implemented  
-- Subserver rawpath code map check  
+- `Subserver` `rawpath` code map check  
 
 __v1.1.1__  
 
-- server modules and sample stats.json  
+- server modules and sample `stats.json`  
 - module documentation  
-- Subserver route methods  
+- `Subserver` route methods  
 
 __v1.1.0__  
 
