@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.4.3__  
+
+- `descriptors` implement `imports` based on [`ide-protoss`](https://github.com/ZetaRet/ide-protoss) requirements  
+
 __v1.4.2__  
 
 - module servers initiate with *global.SERVERRequireModule*  
