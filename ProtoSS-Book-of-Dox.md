@@ -8,4 +8,7 @@ __Included Modules:__
     - [LobbyServer - Lobby auth, rooms, and applications](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/LobbyServer.md)  
       - [CardServer - Connected to lobby with card games and micro apps](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/CardServer.md)  
 
+__Utilities:__  
+- [HTMLParser - RegExp XML processor to object and reversed conversion to HTML](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/utils/html/HTMLParser.md)  
+
 `Links to Markdown generated documents based on JSON descriptors`  
