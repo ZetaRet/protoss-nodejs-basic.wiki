@@ -10,5 +10,6 @@ __Included Modules:__
 
 __Utilities:__  
 - [HTMLParser - RegExp XML processor to object and reversed conversion to HTML](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/utils/html/HTMLParser.md)  
+- [HTMLCache - Swap JS/CSS from filepath into tag as relative, cache as page content](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/utils/html/HTMLCache.md)  
 
 `Links to Markdown generated documents based on JSON descriptors`  
