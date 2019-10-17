@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.1__  
+
+- `HTMLCache` using `HTMLParser` facilitates page/template output  
+
 __v1.5.0__  
 
 - simple `HTMLParser` added in `utils/html`  
