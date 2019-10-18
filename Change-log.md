@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.2__  
+
+- `HTMLCache` supports `despace` both in `CSS` and `JS`, updated documentation  
+
 __v1.5.1__  
 
 - `HTMLCache` using `HTMLParser` facilitates page/template output  
