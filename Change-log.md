@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.3__  
+
+- `HTMLParser` automaton configuration, use with special tags  
+
 __v1.5.2__  
 
 - `HTMLCache` supports `despace` both in `CSS` and `JS`, updated documentation  
