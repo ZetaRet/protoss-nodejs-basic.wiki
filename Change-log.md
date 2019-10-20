@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.5__  
+
+- `HTMLParser` source optimization  
+
 __v1.5.4__  
 
 - `StringLength` nano class added  
