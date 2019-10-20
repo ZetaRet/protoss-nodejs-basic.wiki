@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.4__  
+
+- `StringLength` nano class added  
+
 __v1.5.3__  
 
 - `HTMLParser` automaton configuration, use with special tags  
