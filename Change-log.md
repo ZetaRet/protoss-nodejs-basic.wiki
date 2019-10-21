@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.6__  
+
+- `HTMLCache` source optimization  
+
 __v1.5.5__  
 
 - `HTMLParser` source optimization  
