@@ -11,5 +11,7 @@ __Included Modules:__
 __Utilities:__  
 - [HTMLParser - RegExp XML processor to object and reversed conversion to HTML](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/utils/html/HTMLParser.md)  
 - [HTMLCache - Swap JS/CSS from filepath into tag as relative, cache as page content](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/utils/html/HTMLCache.md)  
+- [StringLength - Computational String](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/utils/nano/StringLength.md)  
+- [RequireSupername - use ProtoSS super qualified names in `require` and `import`](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/utils/nano/RequireSupername.md)  
 
 `Links to Markdown generated documents based on JSON descriptors`  
