@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.7__  
+
+- additional `automata` tags and orders in `HTMLParser`  
+
 __v1.5.6__  
 
 - `HTMLCache` source optimization  
