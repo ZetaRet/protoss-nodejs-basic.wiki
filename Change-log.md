@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.8__  
+
+- `RequireSupername` module swapper of `require`  
+
 __v1.5.7__  
 
 - additional `automata` tags and orders in `HTMLParser`  
