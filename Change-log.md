@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.5.9__  
+
+`utils` source optimization  
+
 __v1.5.8__  
 
 - `RequireSupername` module swapper of `require`  
