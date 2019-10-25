@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.6.0__  
+
+`HTMLParser` debugger and cursor tracer {row:column:cursor:length}  
+
 __v1.5.9__  
 
 `utils` source optimization  
