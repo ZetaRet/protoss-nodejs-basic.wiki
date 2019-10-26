@@ -1,16 +1,20 @@
 ## Change log  
 
+__v1.6.2__  
+
+- `HTMLParser` and `HTMLCache` recache implementation  
+
 __v1.6.1__  
 
-`XProtoSSChe` support of JSON post body in route object  
+- `XProtoSSChe` support of JSON post body in route object  
 
 __v1.6.0__  
 
-`HTMLParser` debugger and cursor tracer {row:column:cursor:length}  
+- `HTMLParser` debugger and cursor tracer {row:column:cursor:length}  
 
 __v1.5.9__  
 
-`utils` source optimization  
+- `utils` source optimization  
 
 __v1.5.8__  
 
