@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.6.1__  
+
+`XProtoSSChe` support of JSON post body in route object  
+
 __v1.6.0__  
 
 `HTMLParser` debugger and cursor tracer {row:column:cursor:length}  
