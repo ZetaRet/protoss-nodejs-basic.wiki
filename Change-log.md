@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.6.3__  
+
+- `HTMLParser` attribute debugger  
+
 __v1.6.2__  
 
 - `HTMLParser` and `HTMLCache` recache implementation  
