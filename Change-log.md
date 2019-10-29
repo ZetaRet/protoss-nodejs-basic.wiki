@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.6.4__  
+
+- `HTMLParser` source optimization, `closeTags` directive  
+
 __v1.6.3__  
 
 - `HTMLParser` attribute debugger  
