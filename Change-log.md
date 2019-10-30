@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.6.5__  
+
+- support of `namespace` in `HTMLParser` format  
+
 __v1.6.4__  
 
 - `HTMLParser` source optimization, `closeTags` directive  
