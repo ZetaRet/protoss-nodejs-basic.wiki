@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.7.0__  
+
+- updated descriptors  
+
 __v1.6.5__  
 
 - support of `namespace` in `HTMLParser` format  
