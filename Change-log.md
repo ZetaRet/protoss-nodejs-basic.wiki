@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.7.1__  
+
+- `loadFromJSON` in `RequireSupername`  
+
 __v1.7.0__  
 
 - updated descriptors  
