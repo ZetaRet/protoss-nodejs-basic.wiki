@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.8.0__  
+
+- add multiple types of `http.ClientRequest` `http.ServerResponse` `http.IncomingMessage` instances across servers for augmentation purposes  
+
 __v1.7.2__  
 
 - add `version` and `license` in `protossdox.json`  
