@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.8.1__  
+
+- add `application` specific requests before rendering `IncomingMessage`  
+- enable `https` server to read external json options  
+
 __v1.8.0__  
 
 - add multiple types of `http.ClientRequest` `http.ServerResponse` `http.IncomingMessage` instances across servers for augmentation purposes  
