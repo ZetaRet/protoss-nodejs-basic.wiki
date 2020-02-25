@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.8.2__  
+
+- add `EVENTS` constants to all servers, and export to module  
+
 __v1.8.1__  
 
 - add `application` specific requests before rendering `IncomingMessage`  
