@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.8.3__  
+
+- add `FSWatcher` to `HTMLParser`, use `watchListener` to update `HTMLCache`  
+
 __v1.8.2__  
 
 - add `EVENTS` constants to all servers, and export to module  
