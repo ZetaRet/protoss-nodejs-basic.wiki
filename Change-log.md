@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.8.6__  
+
+- add `setPages` macro method to `HTMLCache`  
+
 __v1.8.5__  
 
 - add utility methods of watching files in `HTMLCache` and `HTMLParser`  
