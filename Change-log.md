@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.8.5__  
+
+- add utility methods of watching files in `HTMLCache` and `HTMLParser`  
+
 __v1.8.4__  
 
 - add `FSWatcher` map to `HTMLCache`, use `watchListener` to update `HTMLCache`  
