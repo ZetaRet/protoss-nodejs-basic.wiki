@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.8.7__  
+
+- optimize `watchers` mechanic in `HTMLCache` to absorb multiple calls  
+
 __v1.8.6__  
 
 - add `setPages` macro method to `HTMLCache`  
