@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.9.0__  
+
+- add `structures` to `HTMLCache`  
+- add `template` cache mechanic to `HTMLCache`  
+- add `render` and `binders` to page content process  
+
 __v1.8.7__  
 
 - optimize `watchers` mechanic in `HTMLCache` to absorb multiple calls  
