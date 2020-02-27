@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.10.0__  
+
+- optimize source of `index`  
+- upgrade of `search` method in `HTMLParser`  
+
 __v1.9.0__  
 
 - add `structures` to `HTMLCache`  
