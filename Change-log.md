@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.10.1__  
+
+- add `EVENTS` and `EventEmitter` in `HTMLCache`  
+
 __v1.10.0__  
 
 - optimize source of `index`  
