@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.10.2__  
+
+- add `exetemplate` method in page configuration, execute during DOM rendering per each found HTML template  
+- update `EVENTS` in `HTMLCache`  
+
 __v1.10.1__  
 
 - add `EVENTS` and `EventEmitter` in `HTMLCache`  
