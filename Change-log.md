@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.11.1__  
+
+- upgrade modules of servers  
+
 __v1.11.0__  
 
 - add `EVENTS`, `layerInitRequest`, and emit events to `request/response` of `XProtoSSChe` server  
