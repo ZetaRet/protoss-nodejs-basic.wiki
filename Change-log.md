@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.11.0__  
+
+- add `EVENTS`, `layerInitRequest`, and emit events to `request/response` of `XProtoSSChe` server  
+
 __v1.10.2__  
 
 - add `exetemplate` method in page configuration, execute during DOM rendering per each found HTML template  
