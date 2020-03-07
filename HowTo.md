@@ -228,6 +228,17 @@ LoadModule proxy_wstunnel_module modules/mod_proxy_wstunnel.so
 Sockets will leverage the rest of the configuration. We do not recommend the use of `compression` on socket server. Messages should be sent directly using `Socket Controller` of the hybrid `ProtoSS HTTP server`. The controller is a custom implementation of your choice and you can use any web socket server to achieve the effect. Use `SSL` from your `HTTP` server configuration.  
 The socket will operate using HTTP route API to receive/respond to each client socket instead, check [Subserver](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/Subserver.md).  
 
+`Securing` your socket using Apache SSL along with `HTTP` server:  
+The communication between Apache and ProtoSS hybrid server with socket won’t be encrypted, but it will be encrypted from the browser to Apache.  
+Open your `node` socket on url `ws://my.nodewebsite.com.localhost:9999` (simply open port `9999` to WebSocket Server configuration) and follow the legacy `vhost` configuration of secure socket:  
+
+```
+ProxyPass /wss ws://my.nodewebsite.com.localhost:9999 retry=0 keepalive=On  
+ProxyPassReverse /wss ws://my.nodewebsite.com.localhost:9999 retry=0  
+```
+
+Access url for socket now is `wss://my.nodewebsite.com.localhost/wss`  
+
 ##  
 
 The `Apache` configuration can be modified to work with `NGINX` server.  
