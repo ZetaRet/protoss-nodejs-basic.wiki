@@ -219,6 +219,17 @@ Caching of `JS/CSS` files on user machines is not promoted due to security reaso
 
 ##  
 
+`Web Sockets` can work behind proxy and `upgrade` request automatically using `wstunnel` and `htaccess` configuration, including `vhost` configuraiton of `ProxyPass`  
+
+```
+LoadModule proxy_wstunnel_module modules/mod_proxy_wstunnel.so  
+```
+
+Sockets will leverage the rest of the configuration. We do not recommend the use of `compression` on socket server. Messages should be sent directly using `Socket Controller` of the hybrid `ProtoSS HTTP server`. The controller is a custom implementation of your choice and you can use any web socket server to achieve the effect. Use `SSL` from your `HTTP` server configuration.  
+The socket will operate using HTTP route API to receive/respond to each client socket instead, check [Subserver](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/modules/Subserver.md).  
+
+##  
+
 The `Apache` configuration can be modified to work with `NGINX` server.  
 
 `Node.js` works with `PHP` simultaneously, or any other server using `ProxyPass`.  
