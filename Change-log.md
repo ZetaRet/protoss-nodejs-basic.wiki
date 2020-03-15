@@ -1,5 +1,12 @@
 ## Change log  
 
+__v1.12.0__  
+
+- `ProtoSSChe` base server implements additional set of methods as properties for `request`, `cookies`, `body`   
+- `HTMLParser` escapes slash `-` in `RegExp` of attributes and tags  
+- `HTMLParser` tested on `HTML` `XML` `SVG` templates, maps for attribute keys added `whiteList` and `blackList`  
+- `HTMLCache` uses `cfgParser` function in `setPages`  
+
 __v1.11.1__  
 
 - upgrade modules of servers  
