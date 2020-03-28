@@ -1,8 +1,16 @@
 ## Change log  
 
+__v1.12.1__  
+
+- optimize source in `index`  
+- `promiseConnectTo` in `LobbyServer`  
+- current page and index of route object provided in `Subserver`, including proxy page  
+- `addRegPathListener` wrapper in `Subserver`  
+- `dataJoin` property implemented in `index` & `XProtoSSChe`  
+
 __v1.12.0__  
 
-- `ProtoSSChe` base server implements additional set of methods as properties for `request`, `cookies`, `body`   
+- `ProtoSSChe` base server implements additional set of methods as properties for `request`, `cookies`, `body`  
 - `HTMLParser` escapes slash `-` in `RegExp` of attributes and tags  
 - `HTMLParser` tested on `HTML` `XML` `SVG` templates, maps for attribute keys added `whiteList` and `blackList`  
 - `HTMLCache` uses `cfgParser` function in `setPages`  
