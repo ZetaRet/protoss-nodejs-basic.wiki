@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.12.2__  
+
+- upgrade proxy router in `Subserver`  
+
 __v1.12.1__  
 
 - optimize source in `index`  
