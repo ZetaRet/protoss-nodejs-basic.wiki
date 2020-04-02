@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.12.3__  
+
+- upgrade `index` request events  
+
 __v1.12.2__  
 
 - upgrade proxy router in `Subserver`  
