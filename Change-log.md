@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.12.4__  
+
+- update `README.md`  
+- update flags in `Subserver`  
+
 __v1.12.3__  
 
 - upgrade `index` request events  
