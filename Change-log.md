@@ -2,7 +2,7 @@
 
 __v1.12.5__  
 
-- add `query` in `HTMLParser`  
+- add `query` & `HTMLDomElement` in `HTMLParser`  
 
 __v1.12.4__  
 
