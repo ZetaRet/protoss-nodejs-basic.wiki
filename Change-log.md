@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.12.5__  
+
+- add `query` in `HTMLParser`  
+
 __v1.12.4__  
 
 - update `README.md`  
