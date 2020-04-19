@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.12.6__  
+
+- add `querySafe` in `HTMLParser`  
+- add `HTMLDomElement` json descriptor  
+
 __v1.12.5__  
 
 - add `query` & `HTMLDomElement` in `HTMLParser`  
