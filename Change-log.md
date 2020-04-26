@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.12.7__  
+
+- add `MD` documentation and `.js` per side module  
+
 __v1.12.6__  
 
 - add `querySafe` in `HTMLParser`  
