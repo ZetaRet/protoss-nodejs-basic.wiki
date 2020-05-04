@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.12.8__  
+
+- update `MD` documentation  
+- add `H2` insecure support on module instance through `stats.json`  
+
 __v1.12.7__  
 
 - add `MD` documentation and `.js` per side module  
