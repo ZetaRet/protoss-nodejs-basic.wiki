@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.12.9__  
+
+- add `asynchronous grid` to `XProtoSSChe` base server  
+- void `initRoute` methods  
+
 __v1.12.8__  
 
 - update `MD` documentation  
