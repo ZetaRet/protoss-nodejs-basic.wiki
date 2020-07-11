@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.13.0__  
+
+- swap `index` and `ProtoSSChe` modules  
+- install embodiment of `TypeScript` using `d.ts`  
+- auto declare namespace, interfaces and types  
+
 __v1.12.9__  
 
 - add `asynchronous grid` to `XProtoSSChe` base server  
