@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.13.1__  
+
+- update `d.ts` server types  
+
 __v1.13.0__  
 
 - swap `index` and `ProtoSSChe` modules  
