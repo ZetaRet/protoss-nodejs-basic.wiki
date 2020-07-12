@@ -10,3 +10,5 @@ npm install @types/node --save-dev
 [Link to NPM](https://www.npmjs.com/package/@types/node)  
 
 [Link to GitHUb](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node)  
+
+Another way is to copy-paste the global updated directory of `@types/node` into repo `node_modules/@types`.  
