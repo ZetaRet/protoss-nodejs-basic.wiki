@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.13.2__  
+
+- update `d.ts` utils  
+
 __v1.13.1__  
 
 - update `d.ts` server types  
