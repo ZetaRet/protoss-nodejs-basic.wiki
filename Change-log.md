@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.13.4__  
+
+- add module interface in `.d.ts` per server  
+
 __v1.13.3__  
 
 - add `DeepVoyage.ts` server  
