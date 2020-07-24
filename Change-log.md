@@ -1,12 +1,16 @@
 ## Change log  
 
+__v1.14.0__  
+
+- add `utils/web/Cookies`  
+
 __v1.13.5__  
 
 - update module and constructor `d.ts`  
 
 __v1.13.4__  
 
-- add module interface in `.d.ts` per server  
+- add module interface in `d.ts` per server  
 
 __v1.13.3__  
 
