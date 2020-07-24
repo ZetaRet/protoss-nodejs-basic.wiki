@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.13.5__  
+
+- update module and constructor `d.ts`  
+
 __v1.13.4__  
 
 - add module interface in `.d.ts` per server  
