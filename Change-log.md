@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.14.1__  
+
+- add `ServerEnvironment`, `ServerStats`, `ServerOptions`, `BasicServerGlobal` interfaces  
+
 __v1.14.0__  
 
 - add `utils/web/Cookies`  
