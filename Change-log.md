@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.14.3__  
+
+- move `ServerObjects` types from main server  
+- define types of server object maps  
+
 __v1.14.2__  
 
 - add `SplitURL`, `RouteObject`, `AugmentRequest`, `AugmentResponse`, `RoutedResponse`  
