@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.14.2__  
+
+- add `SplitURL`, `RouteObject`, `AugmentRequest`, `AugmentResponse`, `RoutedResponse`  
+- add `DeepVoyage` interfaces and update server  
+
 __v1.14.1__  
 
 - add `ServerEnvironment`, `ServerStats`, `ServerOptions`, `BasicServerGlobal` interfaces  
