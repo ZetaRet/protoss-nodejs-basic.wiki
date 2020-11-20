@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.15.1__  
+
+- update `api` types  
+- update `SocketController` object types  
+- add `APIController.ts`  
+
 __v1.15.0__  
 
 - add `api` types  
