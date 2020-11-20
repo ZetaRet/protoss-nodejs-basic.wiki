@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.15.0__  
+
+- add `api` types  
+- add `APIController`, `ChatController`, `SocketController`  
+- update `ServerObjects`  
+
 __v1.14.3__  
 
 - move `ServerObjects` types from main server  
