@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.15.2__  
+
+- update `ServerTypes`  
+
 __v1.15.1__  
 
 - update `api` types  
