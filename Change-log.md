@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.15.3__  
+
+- objectify types in `HTMLCache`, `HTMLParser`, `HTMLDomElement`  
+
 __v1.15.2__  
 
 - update `ServerTypes`  
