@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.15.4__  
+
+- update `APIController`, `ChatController`, `SocketController` d.ts  
+- update `ChatController` messaging structure  
+
 __v1.15.3__  
 
 - objectify types in `HTMLCache`, `HTMLParser`, `HTMLDomElement`  
