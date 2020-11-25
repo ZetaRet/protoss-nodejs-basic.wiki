@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.15.5__  
+
+- add `ChatController` stream interface  
+
 __v1.15.4__  
 
 - update `APIController`, `ChatController`, `SocketController` d.ts  
