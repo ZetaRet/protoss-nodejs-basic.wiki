@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.15.6__  
+
+- add `EVENTS` to `ChatControllerStatic` interface  
+- add `EnvironmentTypes` to `api` d.ts  
+
 __v1.15.5__  
 
 - add `ChatController` stream interface  
