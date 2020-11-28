@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.15.7__  
+
+- add `Premise` as asynchronous refutation to resolve failed promises of arguable materials  
+
 __v1.15.6__  
 
 - add `EVENTS` to `ChatControllerStatic` interface  
