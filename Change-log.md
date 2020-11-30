@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.15.8__  
+
+- move `ChatStream` interface to separate d.ts  
+- add `Video` and `Audio` stream interface to `api` d.ts  
+
 __v1.15.7__  
 
 - add `Premise` as asynchronous refutation to resolve failed promises of arguable materials  
