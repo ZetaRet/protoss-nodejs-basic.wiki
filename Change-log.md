@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.15.9__  
+
+- add `ChatConfig` interface to `api` d.ts  
+
 __v1.15.8__  
 
 - move `ChatStream` interface to separate d.ts  
