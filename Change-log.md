@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.16.1__  
+
+- add `ServiceEncasement` in `modules` d.ts  
+- type the Cluster Body of `ClusterHead`, `WorkerThread`, `ChildProcess`  
+
 __v1.16.0__  
 
 - update `SocketController` d.ts  
