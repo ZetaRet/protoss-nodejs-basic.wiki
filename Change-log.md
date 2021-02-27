@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.16.2__  
+
+- add `FileUpload` in `api` d.ts  
+- type numeric buffers in `ServerTypes`  
+
 __v1.16.1__  
 
 - add `ServiceEncasement` in `modules` d.ts  
