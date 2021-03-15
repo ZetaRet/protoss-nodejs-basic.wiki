@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.16.3__  
+
+- add `PropagationService` in `modules` d.ts  
+
 __v1.16.2__  
 
 - add `FileUpload` in `api` d.ts  
