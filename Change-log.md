@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.16.4__  
+
+- add `PropagationData` in `api` d.ts  
+
 __v1.16.3__  
 
 - add `PropagationService` in `modules` d.ts  
