@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.16.5__  
+
+- add `VirtualizationService` in `module` d.ts  
+- add `VirtualContainer` in `api` d.ts  
+- update exports interface in d.ts  
+
 __v1.16.4__  
 
 - add `PropagationData` in `api` d.ts  
