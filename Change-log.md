@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.16.6__  
+
+- add `MicroService` in `modules` d.ts  
+
 __v1.16.5__  
 
 - add `VirtualizationService` in `modules` d.ts  
