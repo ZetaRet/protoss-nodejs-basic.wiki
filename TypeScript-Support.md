@@ -13,6 +13,20 @@ npm install @types/node --save-dev
 
 Another way is to copy-paste the global updated directory of `@types/node` into repo `node_modules/@types`.  
 
+## Execution of Scripts Error  
+
+```
+File HDD:\npm\tsc.ps1 cannot be loaded because the execution of scripts is disabled on this system. Please see "get-help about_signing" for more details.
++ tsc <<<<  .\protoss-nodejs-basic
+    + CategoryInfo          : NotSpecified: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : RuntimeException
+```
+
+Use the following terminal snippet:  
+```
+set-executionpolicy remotesigned
+```
+
 ## Configure TypeScript VSCode project  
 
 Create folder on your file system and export/checkout/put all additional local or remote project folders.  
