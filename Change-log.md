@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.17.0__  
+
+- implement `StartUp` and `ShutDown` of server  
+- `index` autostarts  
+- `ProtoSSChe` main module exports changed  
+
 __v1.16.6__  
 
 - add `MicroService` in `modules` d.ts  
