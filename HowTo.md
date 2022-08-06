@@ -69,7 +69,7 @@ Enable `SSL`, if you need it locally, and configure the server keys:
 ```
 LoadModule ssl_module modules/mod_ssl.so
 ```
-Generate self-signed certificates [online](https://www.selfsignedcertificate.com/) or offline.  
+Generate self-signed certificates.  
 Configure listen ports in `httpd`:  
 ```
 Listen 0.0.0.0:80
