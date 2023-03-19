@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.18.0__  
+
+- create pages docs  
+- add examples folder  
+- add html server loading example  
+
 __v1.17.0__  
 
 - implement `StartUp` and `ShutDown` of server  
