@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.18.1__  
+
+- add api provider example  
+
 __v1.18.0__  
 
 - create pages docs  
