@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.18.3__  
+
+- add `__dataJoin`, `__dataPrefix`, `__dataSuffix` to response of `XProtoSSChe` module on `endResponse` method  
+- reformat source  
+
 __v1.18.2__  
 
 - update html server example  
