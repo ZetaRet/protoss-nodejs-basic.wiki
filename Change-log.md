@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.18.2__  
+
+- update html server example  
+
 __v1.18.1__  
 
 - add api provider example  
