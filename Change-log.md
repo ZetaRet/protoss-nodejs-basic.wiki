@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.18.4__  
+
+- fix asyncBuffer in `XProtoSSChe` grid of __async responses on `flushAsyncBuffer`  
+
 __v1.18.3__  
 
 - add `__dataJoin`, `__dataPrefix`, `__dataSuffix` to response of `XProtoSSChe` module on `endResponse` method  
