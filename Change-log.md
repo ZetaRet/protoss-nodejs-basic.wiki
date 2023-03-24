@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.18.5__  
+
+- add `readRequestOnError` boolean flag in `ProtoSSChe` server  
+- add `middleware` array function list in `XProtoSSChe` extended server  
+
 __v1.18.4__  
 
 - fix asyncBuffer in `XProtoSSChe` grid of __async responses on `flushAsyncBuffer`  
