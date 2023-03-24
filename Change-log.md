@@ -1,5 +1,13 @@
 ## Change log  
 
+__v1.18.6__  
+
+- change `onReadRequestBody` to Promise based return for async inheritance  
+- `onReadRequestBody` in `XProtoSSChe` module is now `async` method  
+- `middleware` processing in `XProtoSSChe` server will await Promise returns and break cycle on true  
+- update apiprovider example to test middleware  
+- `endResponse` in `XProtoSSChe` module is `async` method, supports non-string data and Promise await  
+
 __v1.18.5__  
 
 - add `readRequestOnError` boolean flag in `ProtoSSChe` server  
