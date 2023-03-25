@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.18.7__  
+
+- add `contentParsers` function map to extended server, await Promise return  
+
 __v1.18.6__  
 
 - change `onReadRequestBody` to Promise based return for async inheritance  
