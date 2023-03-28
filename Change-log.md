@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.18.8__  
+
+- add `addMethodPathListener` to `Subserver`  
+
 __v1.18.7__  
 
 - add `contentParsers` function map to extended server, await Promise return  
