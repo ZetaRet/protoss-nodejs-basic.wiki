@@ -1,5 +1,11 @@
 ## Change log  
 
+__v1.19.0__  
+
+- emit path stars `*` in `routeCallback` of `Subserver`  
+- add `addParamsPathListener` to `Subserver`  
+- update api provider example  
+
 __v1.18.8__  
 
 - add `addMethodPathListener` to `Subserver`  
