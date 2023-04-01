@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.19.2__  
+
+- add file load example with upload/download  
+
 __v1.19.1__  
 
 - optimize source   
