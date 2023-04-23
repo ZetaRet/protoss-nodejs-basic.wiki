@@ -3,7 +3,15 @@
 For master branch:  
 ```
 "dependencies": {
+  "@types/protoss-nodejs-basic": "git+https://github.com/ZetaRet/protoss-nodejs-basic-types.git",
   "protoss-nodejs-basic": "git+https://github.com/ZetaRet/protoss-nodejs-basic.git"
+}
+```
+
+For tags:  
+```
+"dependencies": {
+  "protoss-nodejs-basic": "git+https://github.com/ZetaRet/protoss-nodejs-basic.git#v2.0.1"
 }
 ```
 
