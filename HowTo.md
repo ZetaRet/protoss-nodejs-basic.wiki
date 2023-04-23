@@ -1,3 +1,12 @@
+## NPM Install  
+
+For master branch:  
+```
+"dependencies": {
+  "protoss-nodejs-basic": "git+https://github.com/ZetaRet/protoss-nodejs-basic.git"
+}
+```
+
 ## Localhost development  
 Configure __hosts__ file if you have access to __/etc/hosts__ and add your subdomain:  
 ```
@@ -249,3 +258,16 @@ Logic is separated by `folder`.
 
 `Now all of your nodes are fully automated with GZIP, SSL, CACHE, H2`  
 
+##  
+
+We call this wearable node architecture the [`Primal Ancient Unhallowed Essence Server Set`](https://www.youtube.com/watch?v=aw0bZdNhuOM)  
+- Apache Helmet `Accursed Visage`  
+- SSL Armor `Cage of the Hellborn`  
+- Cache Gloves `Fiendish Grips`  
+- H2 Pauldrons `Unsanctified Shoulders`  
+- PHP Pants `Unholy Plates`  
+- GZIP Boots `Hell Walkers`  
+
+The `set` appears monstrous but can `transmogrify`, granting more reliable zombie reduction and maintaining an additional `DDoS guarding layer` on top of it for toughness. If you are lucky to get the NGINX Mask with a `diamond` in it, then you can have the `cooldown reduction` stat. Or swap the pants with the Java Leggings. While keeping the general `set bonus`, some magical attributes can create a difference.  
+
+`Accept this configurable torment level and multishot. Hell is a state of mind.`  
