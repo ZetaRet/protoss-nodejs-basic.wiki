@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.0.1__  
+
+- add `package.json`  
+- add const transportation object in middleware  
+- add headers to const object of response middleware  
+
 __v2.0.0__  
 
 - add `pathEmitter` separation of event logic in `Subserver`  
