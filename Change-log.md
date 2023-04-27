@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.0.2__  
+
+- move body in midobj of Subserver middleware  
+- add `__json(data, code?)` to response prototype  
+
 __v2.0.1__  
 
 - add `package.json`  
