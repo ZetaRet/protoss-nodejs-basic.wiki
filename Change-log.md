@@ -1,5 +1,13 @@
 ## Change log  
 
+__v2.1.0__  
+
+- move Premise implementation from `indexPremiseTS` to `api/PremiseData`  
+- fileless startup support  
+- #ENUM map per name of modules loads server  
+- add new globals  
+- compile .js of .ts files  
+
 __v2.0.2__  
 
 - move body in midobj of Subserver middleware  
