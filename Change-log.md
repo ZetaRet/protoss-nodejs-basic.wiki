@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.2.0__  
+
+- add `__breakRoute` after middleware  
+- callback array or function in `addParamsPathListener`  
+- export `getNodeServer` in main server module from `getModuleInstance`  
+
 __v2.1.0__  
 
 - move Premise implementation from `indexPremiseTS` to `api/PremiseData`  
