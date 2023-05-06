@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.3.0__  
+
+- add `BooleanRef`, `NumberRef`, `StringRef` to nano utils  
+- `swapBodyBuffer` in env  
+- move `splitUrl` before request middleware  
+
 __v2.2.0__  
 
 - add `__breakRoute` after middleware  
