@@ -1,5 +1,13 @@
 ## Change log  
 
+__v2.4.0__  
+
+- add `Router` to api and d.ts  
+- `addRouter` method in `Subserver`  
+- new d.ts in `ServerObjects` for `SingleServerStats`, `ClusterStats`  
+- update `apiprovider` example to test `Router`  
+- listen for * path in `addRegExpPathListener`  
+
 __v2.3.0__  
 
 - add `BooleanRef`, `NumberRef`, `StringRef` to nano utils  
