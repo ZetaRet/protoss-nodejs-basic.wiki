@@ -1,5 +1,12 @@
 ## Change log  
 
+__v2.5.0__  
+
+- `endResponse` in `XProtoSSChe` server converts Object and Array to json  
+- update `apiprovider` example to test return of Promise object as json  
+- `removePathListener` also with * path  
+- prototypes to response object: `__asyncEnd`, `__asyncDataEnd`, `__asyncJsonEnd`  
+
 __v2.4.0__  
 
 - add `Router` to api and d.ts  
