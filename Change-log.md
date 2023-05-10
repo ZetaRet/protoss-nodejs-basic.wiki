@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.6.0__  
+
+- use `__await` Promise parameter of response for preconditional balking in `endResponse`  
+- prevent * in page path for input in `routeCallback`  
+
 __v2.5.0__  
 
 - `endResponse` in `XProtoSSChe` server converts Object and Array to json  
