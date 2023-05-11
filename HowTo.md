@@ -36,7 +36,7 @@ Configure __hosts__ file if you have access to __/etc/hosts__ and add your subdo
 - [x] Execute __node example.js__ and start the example.  
 
 - ### Configure your own `application.js`  
-- [ ] check `example.js` configuration  
+- [ ] check examples and `example.js` configuration  
 - [ ] configure `stats.json` with the right server module, you might use your own implementation  
 - [ ] you can change path to `stats.json` from `global.ProtoSSCheStatsFile` before loading `index.js`  
 - [ ] server starts automatically, you might choose to stop it and execute different logic  
