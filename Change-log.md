@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.7.0__  
+
+- move example.js to examples/basic/  
+- `LobbyServer` uses string or buffer in `onConnected`  
+- debugRouteList in `Subserver`  
+
 __v2.6.0__  
 
 - use `__await` Promise parameter of response for preconditional balking in `endResponse`  
