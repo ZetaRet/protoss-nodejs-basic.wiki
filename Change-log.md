@@ -1,5 +1,13 @@
 ## Change log  
 
+__v2.8.0__  
+
+- `__disablePipeline` of response stops the pipeline of `endResponse`  
+- string merger of `__data` executes on non zero length  
+- `headersSent` of response prevents `writeHead` in `endResponse`  
+- `RequestHeaders` and `ResponseHeaders` in d.ts to augment incoming request headers  
+- `REQUEST_URL` and `REQUEST_METHOD` override url/method of request  
+
 __v2.7.0__  
 
 - move example.js to examples/basic/  
