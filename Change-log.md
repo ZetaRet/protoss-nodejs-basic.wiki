@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.9.0__  
+
+- add `.prettierrc.json`  
+- add scripts to `package.json`  
+- run prettier reformat  
+
 __v2.8.0__  
 
 - `__disablePipeline` of response stops the pipeline of `endResponse`  
