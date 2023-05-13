@@ -1,10 +1,10 @@
 ## Install node `@types` by command:  
 ``
-npm install @types/node -g  
+npm install @types/node -g
 ``
 
 ``
-npm install @types/node --save-dev  
+npm install @types/node --save-dev
 ``
 
 [Link to NPM](https://www.npmjs.com/package/@types/node)  
@@ -29,9 +29,33 @@ set-executionpolicy remotesigned
 
 ## Configure TypeScript VSCode project  
 
+
+### prettier and tsc  
+
+Install `prettier` globally:  
+``
+npm install prettier -g
+``
+
+Use npm scripts to compile a project after building or examining `tsconfig.json`:  
+``
+npm run tsc
+``
+
+or  
+
+``
+npm run tsc-pretty
+``
+
+### node_modules  
+
 Create folder on your file system and export/checkout/put all additional local or remote project folders.  
 Create folder `node_modules` and put `symlinks` of `@types` inside, so it can appear on top of `code` project.  
 Add `symlinks` of any other folder and configure workspace environment to follow links on local system.  
+Use `package.json` to install `github/npm` dependencies and packages.  
+
+### compiling  
 
 Compile separate `tsconfig.json` folders by calling from terminal:  
 ```
