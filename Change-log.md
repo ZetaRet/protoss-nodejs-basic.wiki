@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.10.0__  
+
+- add `ListDir` to web utils and d.ts  
+- modify `file_example.js` to service per `ListDir` configuration  
+
 __v2.9.0__  
 
 - add `.prettierrc.json`  
