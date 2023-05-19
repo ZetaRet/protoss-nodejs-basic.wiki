@@ -1,5 +1,7 @@
 ## NPM Install  
 
+Add to your `package.json`:  
+
 For master branch:  
 ```
 "dependencies": {
@@ -12,6 +14,15 @@ For tags:
 ```
 "dependencies": {
   "protoss-nodejs-basic": "git+https://github.com/ZetaRet/protoss-nodejs-basic.git#v2.0.1"
+}
+```
+
+or if the types version exists and matches, otherwise use previous:  
+
+```
+"dependencies": {
+  "@types/protoss-nodejs-basic": "git+https://github.com/ZetaRet/protoss-nodejs-basic.git-types#v2.10.0",
+  "protoss-nodejs-basic": "git+https://github.com/ZetaRet/protoss-nodejs-basic.git#v2.10.0"
 }
 ```
 
