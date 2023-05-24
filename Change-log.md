@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.11.0__  
+
+- update of `README.md`  
+- update of d.ts  
+
 __v2.10.0__  
 
 - add `ListDir` to web utils and d.ts  
