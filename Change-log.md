@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.12.0__  
+
+- add `DataValidator` and d.ts  
+- update `api_example.js` to test validation of input  
+
 __v2.11.0__  
 
 - update of `README.md`  
