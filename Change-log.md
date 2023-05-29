@@ -1,5 +1,9 @@
 ## Change log  
 
+__v2.13.0__  
+
+- add `CharMap` with unicode alphabets  
+
 __v2.12.0__  
 
 - add `DataValidator` and d.ts  
