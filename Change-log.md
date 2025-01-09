@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.13.2__  
+
+- add vscode snippets  
+- add node binary `Randomizer` with seeding to api and d.ts  
+- touch destructering require  
+
 __v2.13.1__  
 
 - add `stock` example  
