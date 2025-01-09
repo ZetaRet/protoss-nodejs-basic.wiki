@@ -1,5 +1,9 @@
 ## Change log  
 
+__v2.13.1__  
+
+- add `stock` example  
+
 __v2.13.0__  
 
 - add `CharMap` with unicode alphabets  
