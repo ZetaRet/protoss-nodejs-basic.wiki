@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.13.3__  
+
+- add `ProtoSSCheRequire` global method to use instead of `require`  
+- support of type:module in package.json  
+- add declare module string path, use node_modules symbolic links automation of folders in case of import  
+
 __v2.13.2__  
 
 - add vscode snippets  
