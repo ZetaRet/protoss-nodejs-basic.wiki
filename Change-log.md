@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.13.4__  
+
+- add `declare module` to d.ts  
+- more snippets plus typescript  
+- update api example to test APISnippetExample, also in vscode_snippets (Router Data Service + CRUD APIController)  
+
 __v2.13.3__  
 
 - add `ProtoSSCheRequire` global method to use instead of `require`  
