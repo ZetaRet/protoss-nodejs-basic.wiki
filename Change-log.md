@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.14.0__  
+
+- update `declare module` to d.ts  
+- add `keepAliveTimeout` and `headersTimeout` to server stats and init set in seconds  
+- update snippets for javascript/typescript  
+
 __v2.13.4__  
 
 - add `declare module` to d.ts  
