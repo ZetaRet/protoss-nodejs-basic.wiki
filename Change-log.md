@@ -1,5 +1,12 @@
 ## Change log  
 
+__v2.14.1__  
+
+- update `HTMLCache` to use `ListDir` browser loading of __style__ and __script__  
+- start type module environment  
+- add global `require`  
+- update examples: __fileload__, __htmlserverload__  
+
 __v2.14.0__  
 
 - update `declare module` to d.ts  
