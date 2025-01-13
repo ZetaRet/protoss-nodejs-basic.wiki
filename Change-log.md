@@ -1,5 +1,9 @@
 ## Change log  
 
+__v2.14.3__  
+
+- update `Cookies` and __apiprovider__ example  
+
 __v2.14.2__  
 
 - `HTMLCache` preference of __base__ or __prefix__, config in `ListDir`  
