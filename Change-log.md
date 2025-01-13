@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.14.2__  
+
+- `HTMLCache` preference of __base__ or __prefix__, config in `ListDir`  
+- add `HTMLParser` decorator and __exe__ functionality per dom element  
+- update example: __htmlserverload__  
+
 __v2.14.1__  
 
 - update `HTMLCache` to use `ListDir` browser loading of __style__ and __script__  
