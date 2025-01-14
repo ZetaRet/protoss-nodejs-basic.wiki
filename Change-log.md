@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.15.3__  
+
+- create `ObfuscateCSSHelper` and `ReplaceHTMLParams` in __utils.html__  
+- create `CookieHelper` in __utils.web__  
+- replace examples with new helper utils  
+
 __v2.15.2__  
 
 - update `HTMLCache` to work with many space separated js node exe methods  
