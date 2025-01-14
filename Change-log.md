@@ -1,5 +1,9 @@
 ## Change log  
 
+__v2.15.0__  
+
+- add global exception and error filter plus boolean  
+
 __v2.14.3__  
 
 - update `Cookies` and __apiprovider__ example  
