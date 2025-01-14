@@ -1,5 +1,12 @@
 ## Change log  
 
+__v2.15.1__  
+
+- optimize `execDom` in `exePage`  
+- clear context using `HTMLParser` and `HTMLCache` recache  
+- add node exe methods to swap content, preserve on modification  
+- test timestamp output of server exported json var  
+
 __v2.15.0__  
 
 - add global exception and error filter plus boolean  
