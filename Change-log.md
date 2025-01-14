@@ -1,5 +1,11 @@
 ## Change log  
 
+__v2.15.2__  
+
+- update `HTMLCache` to work with many space separated js node exe methods  
+- add to __htmlserverload__ obfuscator of html/css with js as an example  
+- style __html__ using random generated class and replace previous on reload  
+
 __v2.15.1__  
 
 - optimize `execDom` in `exePage`  
