@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.16.0__  
+
+- add `d.ts` of new files  
+- update examples  
+
 __v2.15.4__  
 
 - move `Multipart.js` to __utils.web__  
