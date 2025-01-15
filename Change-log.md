@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.15.4__  
+
+- move `Multipart.js` to __utils.web__  
+- update __file_example__  
+
 __v2.15.3__  
 
 - create `ObfuscateCSSHelper` and `ReplaceHTMLParams` in __utils.html__  
