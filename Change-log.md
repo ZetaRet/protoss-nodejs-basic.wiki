@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.17.0__  
+
+- add `Logging` in formats: txt, md  
+- update __api_example__  
+
 __v2.16.0__  
 
 - add `d.ts` of new files  
