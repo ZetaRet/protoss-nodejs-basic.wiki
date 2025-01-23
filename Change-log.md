@@ -1,5 +1,10 @@
 ## Change log  
 
+__v2.18.0__  
+
+- add global exceptions and errors to `d.ts`  
+- add `websocket` example  
+
 __v2.17.0__  
 
 - add `Logging` in formats: txt, md  
