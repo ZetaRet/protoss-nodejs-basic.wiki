@@ -1,5 +1,13 @@
 ## Change log  
 
+__v3.0.0__  
+
+- create `src` and `dist` folders  
+- updated classes, types, examples  
+- change file and namespace to load from `dist`  
+- enable use type __module__ in `tsconfig.json` upto __ES2022__ for projects  
+- add new .ts files  
+
 __v2.18.0__  
 
 - add global exceptions and errors to `d.ts`  
