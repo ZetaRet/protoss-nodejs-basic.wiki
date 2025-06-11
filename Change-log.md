@@ -1,5 +1,11 @@
 ## Change log  
 
+__v3.0.1__  
+
+- add .ts of `StringRef`, `NumberRef`, `BooleanRef`  
+- fix tsc options  
+- recompile  
+
 __v3.0.0__  
 
 - create `src` and `dist` folders  
