@@ -1,6 +1,6 @@
 ## ProtoSS Book of Dox  
 
-# [ ProtoSSChe server](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/distProtoSSChe.md)  
+# [ ProtoSSChe server](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/dist/ProtoSSChe.md)  
 ### [Index](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/dist/index.md)  
 __Included Modules:__  
 - [XProtoSSChe - Basic extender and nullifier](https://github.com/ZetaRet/protoss-nodejs-basic/blob/master/dist/modules/XProtoSSChe.md)  
