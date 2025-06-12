@@ -1,5 +1,10 @@
 ## Change log  
 
+__v3.0.2__  
+
+- add .ts of `RequireSupername`, `CookieHelper`, `ListDir`, `Logging`, `Multipart`  
+- recompile  
+
 __v3.0.1__  
 
 - add .ts of `StringRef`, `NumberRef`, `BooleanRef`  
