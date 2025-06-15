@@ -1,5 +1,10 @@
 ## Change log  
 
+__v3.0.3__  
+
+- add .ts of `HTMLCache`, `HTMLParser`, `HTMLDomElement`, `ObfuscateCSSHelper`, `ReplaceHTMLParams`  
+- recompile  
+
 __v3.0.2__  
 
 - add .ts of `RequireSupername`, `CookieHelper`, `ListDir`, `Logging`, `Multipart`  
