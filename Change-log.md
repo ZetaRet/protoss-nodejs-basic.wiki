@@ -1,5 +1,10 @@
 ## Change log  
 
+__v3.0.4__  
+
+- add .ts of `index`, `ProtoSSChe`  
+- recompile  
+
 __v3.0.3__  
 
 - add .ts of `HTMLCache`, `HTMLParser`, `HTMLDomElement`, `ObfuscateCSSHelper`, `ReplaceHTMLParams`  
