@@ -1,5 +1,9 @@
 ## Change log  
 
+__v3.0.5__  
+
+- add .ts of `XProtoSSChe`, `Subserver`, `Voyage`  
+
 __v3.0.4__  
 
 - add .ts of `index`, `ProtoSSChe`  
