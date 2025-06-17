@@ -1,5 +1,10 @@
 ## Change log  
 
+__v3.0.6__  
+
+- add .ts of `LobbyServer`, `CardServer`  
+- recompile modules  
+
 __v3.0.5__  
 
 - add .ts of `XProtoSSChe`, `Subserver`, `Voyage`  
