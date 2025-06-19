@@ -1,5 +1,11 @@
 ## Change log  
 
+__v3.1.0__  
+
+- add timestamps to request and response  
+- add collection of requests and responses  
+- create async stats view of the system in comparison to server usage based on collection  
+
 __v3.0.6__  
 
 - add .ts of `LobbyServer`, `CardServer`  
