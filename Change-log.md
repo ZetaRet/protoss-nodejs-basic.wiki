@@ -1,5 +1,10 @@
 ## Change log  
 
+__v3.1.1__  
+
+- zero collectionMax to evade collectionRR  
+- add process events and global listeners  
+
 __v3.1.0__  
 
 - add timestamps to request and response  
