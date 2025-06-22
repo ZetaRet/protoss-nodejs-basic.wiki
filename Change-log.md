@@ -1,5 +1,10 @@
 ## Change log  
 
+__v3.1.2__  
+
+- no collectionMax by default  
+- add more stats in `XProtoSSChe` async monitoring  
+
 __v3.1.1__  
 
 - zero collectionMax to evade collectionRR  
