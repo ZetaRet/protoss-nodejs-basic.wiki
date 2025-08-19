@@ -1,5 +1,10 @@
 ## Change log  
 
+__v3.1.3__  
+
+- add process termination signals to global error handling  
+- add disable stats write file global boolean  
+
 __v3.1.2__  
 
 - no collectionMax by default  
