@@ -1,5 +1,9 @@
 ## Change log  
 
+__v3.1.4__
+
+- fix in `LobbyServer` request method  
+
 __v3.1.3__  
 
 - add process termination signals to global error handling  
