@@ -1,5 +1,9 @@
 ## Change log  
 
+__v3.1.5__  
+
+- changes in the star route algorithm of `Subserver`  
+
 __v3.1.4__
 
 - fix in `LobbyServer` request method  
