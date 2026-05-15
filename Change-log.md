@@ -1,5 +1,13 @@
 ## Change log  
 
+__v3.2.0__  
+
+- add proxy examples in `api_example.js`  
+- add main file const export  
+- add `emitStars` to `Subserver` and change proxy to be under `emitExacts` terms  
+- fixes in web socket example  
+- add `SocketController` and `ChatController` to filebase  
+
 __v3.1.5__  
 
 - changes in the star route algorithm of `Subserver`  
