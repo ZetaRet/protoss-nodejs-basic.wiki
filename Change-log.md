@@ -1,5 +1,12 @@
 ## Change log  
 
+__v3.3.0__
+
+- access map per file id and authorization handler in `ListDir`  
+- service files based on permissions including frontend dynamic imports as lazy loading  
+- update in fileload example about ListDir access handling  
+- chat example changed to use the api socket controller  
+
 __v3.2.0__  
 
 - add proxy examples in `api_example.js`  
