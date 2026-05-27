@@ -1,5 +1,13 @@
 ## Change log  
 
+__v3.4.0__
+
+- `HTMLCache` auto __version__ attribute for css and js files, watch for changes  
+- add in `ListDir` __nocache__ per file  
+- add in `ListDir` __hashMap__ caching by prefix for all files (i.e. prefix.[name].[contenthash].js) to construct new main fileid without versioning hash in its name  
+- `ListDir` access now supports star * to check all files  
+- update examples (fileload, htmlserverload) and `d.ts`  
+
 __v3.3.0__
 
 - access map per file id and authorization handler in `ListDir`  
