@@ -1,6 +1,10 @@
 ## Change log  
 
-__v3.4.0__
+__v3.4.1__  
+
+- change watchers in `HTMLCache` to use watch id for many watchers of the same file  
+
+__v3.4.0__  
 
 - `HTMLCache` auto __version__ attribute for css and js files, watch for changes  
 - add in `ListDir` __nocache__ per file  
@@ -8,7 +12,7 @@ __v3.4.0__
 - `ListDir` access now supports star * to check all files  
 - update examples (fileload, htmlserverload) and `d.ts`  
 
-__v3.3.0__
+__v3.3.0__  
 
 - access map per file id and authorization handler in `ListDir`  
 - service files based on permissions including frontend dynamic imports as lazy loading, use of cookie header only with domain path set to root and user session of cookie plus tokens  
