@@ -1,5 +1,11 @@
 ## Change log  
 
+__v3.5.0__  
+
+- `DataValidator` error implementation and reset  
+- update api example with error validation test  
+- update types of `HTMLCache`  
+
 __v3.4.1__  
 
 - change watchers in `HTMLCache` to use watch id for many watchers of the same file  
