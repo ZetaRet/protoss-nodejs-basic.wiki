@@ -1,5 +1,12 @@
 ## Change log  
 
+__v3.6.0__  
+
+- `HTMLCache` despace variation  
+- declare module of `ChatController` for augmentation  
+- change web socket example to extend api `ChatController`  
+- update types  
+
 __v3.5.0__  
 
 - `DataValidator` error implementation and reset  
