@@ -1,5 +1,9 @@
 ## Change log  
 
+__v3.6.1__  
+
+- `DataValidator` update of d.ts and null types, resolve of try catch case  
+
 __v3.6.0__  
 
 - `HTMLCache` despace variation  
