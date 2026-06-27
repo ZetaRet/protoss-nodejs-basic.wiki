@@ -1,5 +1,9 @@
 ## Change log  
 
+__v3.6.2__  
+
+- `DataValidator` implement array and data null types, resolve additional try catch cases  
+
 __v3.6.1__  
 
 - `DataValidator` update of d.ts and null types, resolve of try catch case  
